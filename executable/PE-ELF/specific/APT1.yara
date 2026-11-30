@@ -491,7 +491,7 @@ rule Elise
     $a
 }
 
-rule EclipseSunCloudRAT : vetted
+rule EclipseSunCloudRAT : refined
 {
     meta:
         author = "AlienVault Labs"
