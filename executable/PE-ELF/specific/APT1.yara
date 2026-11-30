@@ -506,7 +506,7 @@ rule EclipseSunCloudRAT
     $f = "/uc_server/data/forum.asp" wide ascii
 
   condition:
-    any of them
+    uint16(0) == 0x5A4D and any of them
 }
 
 rule MoonProject
